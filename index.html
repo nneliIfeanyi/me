@@ -1,0 +1,819 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ifeanyi Victor - Full Stack Developer Portfolio</title>
+    <script src="https://cdn.tailwindcss.com/3.4.16"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="css.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/remixicon/4.6.0/remixicon.min.css">
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        primary: '#4f46e5',
+                        secondary: '#06b6d4'
+                    },
+                    borderRadius: {
+                        'none': '0px',
+                        'sm': '4px',
+                        DEFAULT: '8px',
+                        'md': '12px',
+                        'lg': '16px',
+                        'xl': '20px',
+                        '2xl': '24px',
+                        '3xl': '32px',
+                        'full': '9999px',
+                        'button': '8px'
+                    },
+                    fontFamily: {
+                        sans: ['Inter', 'sans-serif']
+                    }
+                }
+            }
+        }
+    </script>
+
+</head>
+
+<body>
+
+    <div class="progress-bar" id="progressBar"></div>
+
+    <nav id="navbar" class="fixed top-0 w-full z-50 transition-all duration-300">
+        <div class="max-w-7xl mx-auto px-6 py-4 flex items-center justify-between">
+            <div class="text-2xl font-bold gradient-text">IV</div>
+            <div class="hidden md:flex items-center gap-8">
+                <a href="#home" class="text-slate-300 hover:text-white transition-colors duration-300">Home</a>
+                <a href="#about" class="text-slate-300 hover:text-white transition-colors duration-300">About</a>
+                <a href="#skills" class="text-slate-300 hover:text-white transition-colors duration-300">Skills</a>
+                <a href="#services" class="text-slate-300 hover:text-white transition-colors duration-300">Services</a>
+                <a href="#projects" class="text-slate-300 hover:text-white transition-colors duration-300">Projects</a>
+                <!-- <a href="#experience"
+                    class="text-slate-300 hover:text-white transition-colors duration-300">Experience</a> -->
+                <a href="#contact" class="text-slate-300 hover:text-white transition-colors duration-300">Contact</a>
+            </div>
+            <button id="menuBtn" class="md:hidden w-10 h-10 flex items-center justify-center text-2xl text-white">
+                <i class="ri-menu-line"></i>
+            </button>
+        </div>
+        <div id="mobileMenu" class="hidden md:hidden glass-dark">
+            <div class="px-6 py-4 flex flex-col gap-4">
+                <a href="#home" class="text-slate-300 hover:text-white transition-colors duration-300">Home</a>
+                <a href="#about" class="text-slate-300 hover:text-white transition-colors duration-300">About</a>
+                <a href="#skills" class="text-slate-300 hover:text-white transition-colors duration-300">Skills</a>
+                <a href="#services" class="text-slate-300 hover:text-white transition-colors duration-300">Services</a>
+                <a href="#projects" class="text-slate-300 hover:text-white transition-colors duration-300">Projects</a>
+                <!-- <a href="#experience"
+                    class="text-slate-300 hover:text-white transition-colors duration-300">Experience</a> -->
+                <a href="#contact" class="text-slate-300 hover:text-white transition-colors duration-300">Contact</a>
+            </div>
+        </div>
+    </nav>
+
+    <section id="home" class="relative min-h-screen flex items-center justify-center overflow-hidden pt-20">
+        <div class="absolute inset-0 bg-gradient-to-br from-slate-900 via-slate-800 to-slate-900 grid-pattern"></div>
+        <div class="absolute top-20 left-10 w-96 h-96 bg-indigo-600 rounded-full blob animate-float"></div>
+        <div class="absolute bottom-20 right-10 w-80 h-80 bg-cyan-600 rounded-full blob animate-float"
+            style="animation-delay:1s"></div>
+        <div class="relative z-10 max-w-7xl mx-auto px-6 w-full">
+            <div class="flex flex-col lg:flex-row items-center justify-between gap-12">
+                <div class="flex-1 text-center lg:text-left fade-in-up">
+                    <h1 class="text-5xl md:text-6xl lg:text-7xl font-bold mb-6 gradient-text">Ifeanyi Victor</h1>
+                    <p class="text-xl md:text-2xl text-slate-300 mb-8 leading-relaxed">Full Stack Web Developer crafting
+                        exceptional digital experiences with modern technologies and innovative solutions</p>
+                    <div class="flex flex-col sm:flex-row gap-4 justify-center lg:justify-start">
+                        <a href="#projects"
+                            class="btn-gradient text-white px-8 py-4 !rounded-button font-semibold hover:scale-105 transition-all duration-300 shadow-xl hover:shadow-glow whitespace-nowrap">View
+                            Projects</a>
+                        <a href="https://github.com/yourusername" target="_blank"
+                            class="glass text-white px-8 py-4 !rounded-button font-semibold hover:scale-105 transition-all duration-300 whitespace-nowrap">Github</a>
+                    </div>
+                </div>
+                <div class="flex-1 flex justify-center lg:justify-end fade-in-up" style="animation-delay:0.2s">
+                    <div class="relative">
+                        <div class="w-80 h-80 rounded-full glass p-2">
+                            <img src="https://readdy.ai/api/search-image?query=professional%20headshot%20portrait%20of%20confident%20young%20developer%20with%20modern%20casual%20business%20attire%20against%20clean%20minimalist%20studio%20background%20with%20soft%20lighting%20high%20quality%20photography&width=320&height=320&seq=hero-portrait-001&orientation=squarish"
+                                alt="Ifeanyi Victor" class="w-full h-full rounded-full object-cover object-top">
+                        </div>
+                        <div
+                            class="absolute -bottom-4 -right-4 w-24 h-24 bg-gradient-to-br from-indigo-600 to-cyan-600 rounded-full flex items-center justify-center text-4xl animate-float">
+                            <i class="ri-code-s-slash-line text-white"></i>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="absolute bottom-8 left-1/2 transform -translate-x-1/2 animate-bounce-slow">
+            <a href="#about"
+                class="w-12 h-12 flex items-center justify-center text-3xl text-white opacity-60 hover:opacity-100 transition-opacity duration-300">
+                <i class="ri-arrow-down-line"></i>
+            </a>
+        </div>
+    </section>
+
+    <section id="about" class="relative py-24 overflow-hidden">
+        <div class="absolute top-1/4 right-10 w-96 h-96 bg-indigo-600 rounded-full blob"></div>
+        <div class="absolute bottom-1/4 left-10 w-80 h-80 bg-cyan-600 rounded-full blob"></div>
+        <div class="relative z-10 max-w-7xl mx-auto px-6">
+            <div class="text-center mb-16">
+                <h2 class="text-4xl md:text-5xl font-bold mb-4">About Me</h2>
+                <div class="w-24 h-1 bg-gradient-to-r from-indigo-600 to-cyan-600 mx-auto rounded-full"></div>
+            </div>
+            <div class="grid md:grid-cols-2 gap-12 items-center">
+                <div class="glass rounded-2xl p-8 hover:scale-105 transition-all duration-300 shadow-2xl">
+                    <h3 class="text-2xl font-bold mb-6 gradient-text">Skills Overview</h3>
+                    <div class="grid grid-cols-3 gap-6">
+                        <div class="text-center">
+                            <div class="w-16 h-16 mx-auto mb-3 flex items-center justify-center text-4xl text-cyan-400">
+                                <i class="ri-reactjs-line"></i>
+                            </div>
+                            <p class="text-sm text-slate-300">React</p>
+                        </div>
+                        <div class="text-center">
+                            <div
+                                class="w-16 h-16 mx-auto mb-3 flex items-center justify-center text-4xl text-green-400">
+                                <i class="ri-nodejs-line"></i>
+                            </div>
+                            <p class="text-sm text-slate-300">Node.js</p>
+                        </div>
+                        <div class="text-center">
+                            <div class="w-16 h-16 mx-auto mb-3 flex items-center justify-center text-4xl text-blue-400">
+                                <i class="ri-database-2-line"></i>
+                            </div>
+                            <p class="text-sm text-slate-300">Database</p>
+                        </div>
+                        <div class="text-center">
+                            <div
+                                class="w-16 h-16 mx-auto mb-3 flex items-center justify-center text-4xl text-yellow-400">
+                                <i class="ri-javascript-line"></i>
+                            </div>
+                            <p class="text-sm text-slate-300">JavaScript</p>
+                        </div>
+                        <div class="text-center">
+                            <div
+                                class="w-16 h-16 mx-auto mb-3 flex items-center justify-center text-4xl text-purple-400">
+                                <i class="ri-git-branch-line"></i>
+                            </div>
+                            <p class="text-sm text-slate-300">Git</p>
+                        </div>
+                        <div class="text-center">
+                            <div
+                                class="w-16 h-16 mx-auto mb-3 flex items-center justify-center text-4xl text-orange-400">
+                                <i class="ri-html5-line"></i>
+                            </div>
+                            <p class="text-sm text-slate-300">HTML5</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="space-y-6">
+                    <p class="text-lg text-slate-300 leading-relaxed">Hi, I'm Ifeanyi Victor, a passionate full stack
+                        web
+                        developer with over 5 years of experience building scalable web applications and digital
+                        solutions. I specialize in creating seamless user experiences through clean code and modern
+                        design principles.</p>
+                    <p class="text-lg text-slate-300 leading-relaxed">My expertise spans across frontend and backend
+                        technologies, including React, Node.js, and various database systems. I thrive in collaborative
+                        environments and enjoy turning complex problems into elegant solutions.</p>
+                    <p class="text-lg text-slate-300 leading-relaxed">Let's work together to bring your ideas to life
+                        with cutting-edge technology and exceptional design.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="skills" class="relative py-24 bg-slate-900 overflow-hidden">
+        <div class="relative z-10 max-w-7xl mx-auto px-6">
+            <div class="text-center mb-16">
+                <h2 class="text-4xl md:text-5xl font-bold mb-4">Tech Stack</h2>
+                <div class="w-24 h-1 bg-gradient-to-r from-indigo-600 to-cyan-600 mx-auto rounded-full"></div>
+            </div>
+            <div class="mb-12">
+                <h3 class="text-2xl font-bold mb-6 text-center gradient-text">Frontend</h3>
+                <div class="grid grid-cols-2 md:grid-cols-5 gap-6">
+                    <div class="skill-card glass rounded-xl p-6 text-center">
+                        <div class="w-16 h-16 mx-auto mb-4 flex items-center justify-center text-5xl text-cyan-400">
+                            <i class="ri-reactjs-line"></i>
+                        </div>
+                        <h4 class="text-lg font-semibold mb-2">React</h4>
+                        <div class="w-full bg-slate-700 rounded-full h-2 mb-2">
+                            <div class="bg-gradient-to-r from-indigo-600 to-cyan-600 h-2 rounded-full"
+                                style="width:90%"></div>
+                        </div>
+                        <p class="text-sm text-slate-400">Expert</p>
+                    </div>
+                    <div class="skill-card glass rounded-xl p-6 text-center">
+                        <div class="w-16 h-16 mx-auto mb-4 flex items-center justify-center text-5xl text-green-400">
+                            <i class="ri-vuejs-line"></i>
+                        </div>
+                        <h4 class="text-lg font-semibold mb-2">Vue.js</h4>
+                        <div class="w-full bg-slate-700 rounded-full h-2 mb-2">
+                            <div class="bg-gradient-to-r from-indigo-600 to-cyan-600 h-2 rounded-full"
+                                style="width:85%"></div>
+                        </div>
+                        <p class="text-sm text-slate-400">Advanced</p>
+                    </div>
+                    <div class="skill-card glass rounded-xl p-6 text-center">
+                        <div class="w-16 h-16 mx-auto mb-4 flex items-center justify-center text-5xl text-blue-400">
+                            <i class="ri-css3-line"></i>
+                        </div>
+                        <h4 class="text-lg font-semibold mb-2">CSS3</h4>
+                        <div class="w-full bg-slate-700 rounded-full h-2 mb-2">
+                            <div class="bg-gradient-to-r from-indigo-600 to-cyan-600 h-2 rounded-full"
+                                style="width:95%"></div>
+                        </div>
+                        <p class="text-sm text-slate-400">Expert</p>
+                    </div>
+                    <div class="skill-card glass rounded-xl p-6 text-center">
+                        <div class="w-16 h-16 mx-auto mb-4 flex items-center justify-center text-5xl text-purple-400">
+                            <i class="ri-tailwind-css-line"></i>
+                        </div>
+                        <h4 class="text-lg font-semibold mb-2">Tailwind</h4>
+                        <div class="w-full bg-slate-700 rounded-full h-2 mb-2">
+                            <div class="bg-gradient-to-r from-indigo-600 to-cyan-600 h-2 rounded-full"
+                                style="width:92%"></div>
+                        </div>
+                        <p class="text-sm text-slate-400">Expert</p>
+                    </div>
+                    <div class="skill-card glass rounded-xl p-6 text-center">
+                        <div class="w-16 h-16 mx-auto mb-4 flex items-center justify-center text-5xl text-indigo-400">
+                            <i class="ri-bootstrap-line"></i>
+                        </div>
+                        <h4 class="text-lg font-semibold mb-2">Bootstrap</h4>
+                        <div class="w-full bg-slate-700 rounded-full h-2 mb-2">
+                            <div class="bg-gradient-to-r from-indigo-600 to-cyan-600 h-2 rounded-full"
+                                style="width:88%"></div>
+                        </div>
+                        <p class="text-sm text-slate-400">Advanced</p>
+                    </div>
+                </div>
+            </div>
+            <div class="mb-12">
+                <h3 class="text-2xl font-bold mb-6 text-center gradient-text">Backend</h3>
+                <div class="grid grid-cols-2 md:grid-cols-4 gap-6">
+                    <div class="skill-card glass rounded-xl p-6 text-center">
+                        <div class="w-16 h-16 mx-auto mb-4 flex items-center justify-center text-5xl text-green-400">
+                            <i class="ri-nodejs-line"></i>
+                        </div>
+                        <h4 class="text-lg font-semibold mb-2">Node.js</h4>
+                        <div class="w-full bg-slate-700 rounded-full h-2 mb-2">
+                            <div class="bg-gradient-to-r from-indigo-600 to-cyan-600 h-2 rounded-full"
+                                style="width:88%"></div>
+                        </div>
+                        <p class="text-sm text-slate-400">Advanced</p>
+                    </div>
+                    <div class="skill-card glass rounded-xl p-6 text-center">
+                        <div class="w-16 h-16 mx-auto mb-4 flex items-center justify-center text-5xl text-yellow-400">
+                            <i class="ri-javascript-line"></i>
+                        </div>
+                        <h4 class="text-lg font-semibold mb-2">Express</h4>
+                        <div class="w-full bg-slate-700 rounded-full h-2 mb-2">
+                            <div class="bg-gradient-to-r from-indigo-600 to-cyan-600 h-2 rounded-full"
+                                style="width:90%"></div>
+                        </div>
+                        <p class="text-sm text-slate-400">Expert</p>
+                    </div>
+                    <div class="skill-card glass rounded-xl p-6 text-center">
+                        <div class="w-16 h-16 mx-auto mb-4 flex items-center justify-center text-5xl text-blue-400">
+                            <i class="ri-code-s-slash-line"></i>
+                        </div>
+                        <h4 class="text-lg font-semibold mb-2">Python</h4>
+                        <div class="w-full bg-slate-700 rounded-full h-2 mb-2">
+                            <div class="bg-gradient-to-r from-indigo-600 to-cyan-600 h-2 rounded-full"
+                                style="width:80%"></div>
+                        </div>
+                        <p class="text-sm text-slate-400">Intermediate</p>
+                    </div>
+                    <div class="skill-card glass rounded-xl p-6 text-center">
+                        <div class="w-16 h-16 mx-auto mb-4 flex items-center justify-center text-5xl text-red-400">
+                            <i class="ri-fire-line"></i>
+                        </div>
+                        <h4 class="text-lg font-semibold mb-2">REST API</h4>
+                        <div class="w-full bg-slate-700 rounded-full h-2 mb-2">
+                            <div class="bg-gradient-to-r from-indigo-600 to-cyan-600 h-2 rounded-full"
+                                style="width:93%"></div>
+                        </div>
+                        <p class="text-sm text-slate-400">Expert</p>
+                    </div>
+                </div>
+            </div>
+            <div class="mb-12">
+                <h3 class="text-2xl font-bold mb-6 text-center gradient-text">Database</h3>
+                <div class="grid grid-cols-2 md:grid-cols-4 gap-6">
+                    <div class="skill-card glass rounded-xl p-6 text-center">
+                        <div class="w-16 h-16 mx-auto mb-4 flex items-center justify-center text-5xl text-blue-400">
+                            <i class="ri-database-2-line"></i>
+                        </div>
+                        <h4 class="text-lg font-semibold mb-2">MongoDB</h4>
+                        <div class="w-full bg-slate-700 rounded-full h-2 mb-2">
+                            <div class="bg-gradient-to-r from-indigo-600 to-cyan-600 h-2 rounded-full"
+                                style="width:87%"></div>
+                        </div>
+                        <p class="text-sm text-slate-400">Advanced</p>
+                    </div>
+                    <div class="skill-card glass rounded-xl p-6 text-center">
+                        <div class="w-16 h-16 mx-auto mb-4 flex items-center justify-center text-5xl text-cyan-400">
+                            <i class="ri-database-line"></i>
+                        </div>
+                        <h4 class="text-lg font-semibold mb-2">PostgreSQL</h4>
+                        <div class="w-full bg-slate-700 rounded-full h-2 mb-2">
+                            <div class="bg-gradient-to-r from-indigo-600 to-cyan-600 h-2 rounded-full"
+                                style="width:85%"></div>
+                        </div>
+                        <p class="text-sm text-slate-400">Advanced</p>
+                    </div>
+                    <div class="skill-card glass rounded-xl p-6 text-center">
+                        <div class="w-16 h-16 mx-auto mb-4 flex items-center justify-center text-5xl text-green-400">
+                            <i class="ri-database-2-line"></i>
+                        </div>
+                        <h4 class="text-lg font-semibold mb-2">MySQL</h4>
+                        <div class="w-full bg-slate-700 rounded-full h-2 mb-2">
+                            <div class="bg-gradient-to-r from-indigo-600 to-cyan-600 h-2 rounded-full"
+                                style="width:88%"></div>
+                        </div>
+                        <p class="text-sm text-slate-400">Advanced</p>
+                    </div>
+                    <div class="skill-card glass rounded-xl p-6 text-center">
+                        <div class="w-16 h-16 mx-auto mb-4 flex items-center justify-center text-5xl text-red-400">
+                            <i class="ri-database-2-line"></i>
+                        </div>
+                        <h4 class="text-lg font-semibold mb-2">Redis</h4>
+                        <div class="w-full bg-slate-700 rounded-full h-2 mb-2">
+                            <div class="bg-gradient-to-r from-indigo-600 to-cyan-600 h-2 rounded-full"
+                                style="width:82%"></div>
+                        </div>
+                        <p class="text-sm text-slate-400">Intermediate</p>
+                    </div>
+                </div>
+            </div>
+            <div>
+                <h3 class="text-2xl font-bold mb-6 text-center gradient-text">Tools & Others</h3>
+                <div class="grid grid-cols-2 md:grid-cols-4 gap-6">
+                    <div class="skill-card glass rounded-xl p-6 text-center">
+                        <div class="w-16 h-16 mx-auto mb-4 flex items-center justify-center text-5xl text-orange-400">
+                            <i class="ri-git-branch-line"></i>
+                        </div>
+                        <h4 class="text-lg font-semibold mb-2">Git</h4>
+                        <div class="w-full bg-slate-700 rounded-full h-2 mb-2">
+                            <div class="bg-gradient-to-r from-indigo-600 to-cyan-600 h-2 rounded-full"
+                                style="width:95%"></div>
+                        </div>
+                        <p class="text-sm text-slate-400">Expert</p>
+                    </div>
+                    <div class="skill-card glass rounded-xl p-6 text-center">
+                        <div class="w-16 h-16 mx-auto mb-4 flex items-center justify-center text-5xl text-blue-400">
+                            <i class="ri-docker-line"></i>
+                        </div>
+                        <h4 class="text-lg font-semibold mb-2">Docker</h4>
+                        <div class="w-full bg-slate-700 rounded-full h-2 mb-2">
+                            <div class="bg-gradient-to-r from-indigo-600 to-cyan-600 h-2 rounded-full"
+                                style="width:83%"></div>
+                        </div>
+                        <p class="text-sm text-slate-400">Intermediate</p>
+                    </div>
+                    <div class="skill-card glass rounded-xl p-6 text-center">
+                        <div class="w-16 h-16 mx-auto mb-4 flex items-center justify-center text-5xl text-purple-400">
+                            <i class="ri-github-line"></i>
+                        </div>
+                        <h4 class="text-lg font-semibold mb-2">GitHub</h4>
+                        <div class="w-full bg-slate-700 rounded-full h-2 mb-2">
+                            <div class="bg-gradient-to-r from-indigo-600 to-cyan-600 h-2 rounded-full"
+                                style="width:92%"></div>
+                        </div>
+                        <p class="text-sm text-slate-400">Expert</p>
+                    </div>
+                    <div class="skill-card glass rounded-xl p-6 text-center">
+                        <div class="w-16 h-16 mx-auto mb-4 flex items-center justify-center text-5xl text-green-400">
+                            <i class="ri-terminal-box-line"></i>
+                        </div>
+                        <h4 class="text-lg font-semibold mb-2">CLI</h4>
+                        <div class="w-full bg-slate-700 rounded-full h-2 mb-2">
+                            <div class="bg-gradient-to-r from-indigo-600 to-cyan-600 h-2 rounded-full"
+                                style="width:90%"></div>
+                        </div>
+                        <p class="text-sm text-slate-400">Expert</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="services" class="relative py-24 overflow-hidden">
+        <div class="absolute top-1/4 right-0 w-96 h-96 bg-cyan-600 rounded-full blob"></div>
+        <div class="absolute bottom-1/4 left-0 w-80 h-80 bg-indigo-600 rounded-full blob"></div>
+        <div class="relative z-10 max-w-7xl mx-auto px-6">
+            <div class="text-center mb-16">
+                <h2 class="text-4xl md:text-5xl font-bold mb-4">Services</h2>
+                <div class="w-24 h-1 bg-gradient-to-r from-indigo-600 to-cyan-600 mx-auto rounded-full"></div>
+                <p class="mt-6 text-lg text-slate-300 max-w-3xl mx-auto">High-impact services designed for serious
+                    brands.</p>
+            </div>
+            <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-6">
+                <div class="service-card glass rounded-2xl p-6 hover:scale-105 transition-all duration-300 shadow-xl">
+                    <div
+                        class="w-14 h-14 mb-4 flex items-center justify-center text-2xl bg-gradient-to-br from-indigo-600 to-cyan-600 rounded-lg">
+                        <i class="ri-code-box-line text-white"></i>
+                    </div>
+                    <h3 class="text-xl font-bold mb-3">Website Development</h3>
+                    <p class="text-slate-300">Custom buildouts for modern marketing sites and business software.</p>
+                </div>
+                <div class="service-card glass rounded-2xl p-6 hover:scale-105 transition-all duration-300 shadow-xl">
+                    <div
+                        class="w-14 h-14 mb-4 flex items-center justify-center text-2xl bg-gradient-to-br from-indigo-600 to-cyan-600 rounded-lg">
+                        <i class="ri-building-2-line text-white"></i>
+                    </div>
+                    <h3 class="text-xl font-bold mb-3">Business Websites</h3>
+                    <p class="text-slate-300">Professional online presence that establishes authority and trust.</p>
+                </div>
+                <div class="service-card glass rounded-2xl p-6 hover:scale-105 transition-all duration-300 shadow-xl">
+                    <div
+                        class="w-14 h-14 mb-4 flex items-center justify-center text-2xl bg-gradient-to-br from-indigo-600 to-cyan-600 rounded-lg">
+                        <i class="ri-graduation-cap-line text-white"></i>
+                    </div>
+                    <h3 class="text-xl font-bold mb-3">School Management Systems</h3>
+                    <p class="text-slate-300">Role-based portals for admissions, records, staff, and academic
+                        operations.</p>
+                </div>
+                <div class="service-card glass rounded-2xl p-6 hover:scale-105 transition-all duration-300 shadow-xl">
+                    <div
+                        class="w-14 h-14 mb-4 flex items-center justify-center text-2xl bg-gradient-to-br from-indigo-600 to-cyan-600 rounded-lg">
+                        <i class="ri-shopping-bag-3-line text-white"></i>
+                    </div>
+                    <h3 class="text-xl font-bold mb-3">E-commerce Websites</h3>
+                    <p class="text-slate-300">Conversion-driven shops designed for clarity, trust, and growth.</p>
+                </div>
+                <div class="service-card glass rounded-2xl p-6 hover:scale-105 transition-all duration-300 shadow-xl">
+                    <div
+                        class="w-14 h-14 mb-4 flex items-center justify-center text-2xl bg-gradient-to-br from-indigo-600 to-cyan-600 rounded-lg">
+                        <i class="ri-line-chart-line text-white"></i>
+                    </div>
+                    <h3 class="text-xl font-bold mb-3">Dashboard Development</h3>
+                    <p class="text-slate-300">Operational dashboards with insightful metrics and clean interactions.</p>
+                </div>
+                <div class="service-card glass rounded-2xl p-6 hover:scale-105 transition-all duration-300 shadow-xl">
+                    <div
+                        class="w-14 h-14 mb-4 flex items-center justify-center text-2xl bg-gradient-to-br from-indigo-600 to-cyan-600 rounded-lg">
+                        <i class="ri-tools-line text-white"></i>
+                    </div>
+                    <h3 class="text-xl font-bold mb-3">Website Maintenance</h3>
+                    <p class="text-slate-300">Reliable support, updates, bug fixes, and long-term performance care.</p>
+                </div>
+                <div class="service-card glass rounded-2xl p-6 hover:scale-105 transition-all duration-300 shadow-xl">
+                    <div
+                        class="w-14 h-14 mb-4 flex items-center justify-center text-2xl bg-gradient-to-br from-indigo-600 to-cyan-600 rounded-lg">
+                        <i class="ri-palette-line text-white"></i>
+                    </div>
+                    <h3 class="text-xl font-bold mb-3">UI Implementation</h3>
+                    <p class="text-slate-300">Premium interfaces shaped for clarity, comfort, and conversion.</p>
+                </div>
+                <div class="service-card glass rounded-2xl p-6 hover:scale-105 transition-all duration-300 shadow-xl">
+                    <div
+                        class="w-14 h-14 mb-4 flex items-center justify-center text-2xl bg-gradient-to-br from-indigo-600 to-cyan-600 rounded-lg">
+                        <i class="ri-speed-up-line text-white"></i>
+                    </div>
+                    <h3 class="text-xl font-bold mb-3">Performance Optimization</h3>
+                    <p class="text-slate-300">Faster load times, SEO best practices, and smoother user journeys.</p>
+                </div>
+                <div class="service-card glass rounded-2xl p-6 hover:scale-105 transition-all duration-300 shadow-xl">
+                    <div
+                        class="w-14 h-14 mb-4 flex items-center justify-center text-2xl bg-gradient-to-br from-indigo-600 to-cyan-600 rounded-lg">
+                        <i class="ri-plug-2-line text-white"></i>
+                    </div>
+                    <h3 class="text-xl font-bold mb-3">API Integration</h3>
+                    <p class="text-slate-300">Connect your systems to payment gateways, CRMs, analytics, and more.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="projects" class="relative py-24 overflow-hidden">
+        <div class="absolute top-1/3 left-0 w-96 h-96 bg-indigo-600 rounded-full blob"></div>
+        <div class="absolute bottom-1/3 right-0 w-80 h-80 bg-cyan-600 rounded-full blob"></div>
+        <div class="relative z-10 max-w-7xl mx-auto px-6">
+            <div class="text-center mb-16">
+                <h2 class="text-4xl md:text-5xl font-bold mb-4">Featured Work</h2>
+                <div class="w-24 h-1 bg-gradient-to-r from-indigo-600 to-cyan-600 mx-auto rounded-full"></div>
+            </div>
+            <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
+                <div class="project-card glass rounded-2xl overflow-hidden shadow-2xl">
+                    <div class="relative h-64">
+                        <img src="https://readdy.ai/api/search-image?query=modern%20e-commerce%20website%20interface%20showing%20elegant%20product%20grid%20layout%20with%20clean%20design%20shopping%20cart%20and%20checkout%20features%20professional%20web%20design%20mockup%20on%20laptop%20screen%20high%20quality&width=400&height=300&seq=project-ecommerce-001&orientation=landscape"
+                            alt="E-Commerce Platform" class="w-full h-full object-cover object-top">
+                        <div class="project-overlay flex items-end p-6">
+                            <div class="w-full">
+                                <h3 class="text-2xl font-bold mb-2">E-Commerce Platform</h3>
+                                <div class="flex flex-wrap gap-2 mb-4">
+                                    <span class="glass px-3 py-1 rounded-full text-xs">React</span>
+                                    <span class="glass px-3 py-1 rounded-full text-xs">Node.js</span>
+                                    <span class="glass px-3 py-1 rounded-full text-xs">MongoDB</span>
+                                </div>
+                                <p class="text-sm text-slate-300 mb-4">Full-featured online store with payment
+                                    integration, inventory management, and real-time order tracking</p>
+                                <div class="flex gap-3">
+                                    <a href="#"
+                                        class="btn-gradient px-4 py-2 !rounded-button text-sm font-semibold hover:scale-105 transition-all duration-300 whitespace-nowrap">Live
+                                        Demo</a>
+                                    <a href="#"
+                                        class="glass px-4 py-2 !rounded-button text-sm font-semibold hover:scale-105 transition-all duration-300 whitespace-nowrap">Source
+                                        Code</a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="project-card glass rounded-2xl overflow-hidden shadow-2xl">
+                    <div class="relative h-64">
+                        <img src="https://readdy.ai/api/search-image?query=sleek%20task%20management%20dashboard%20interface%20with%20kanban%20board%20drag%20and%20drop%20cards%20project%20timeline%20charts%20modern%20productivity%20app%20design%20on%20desktop%20monitor%20professional%20ui&width=400&height=300&seq=project-taskmanager-002&orientation=landscape"
+                            alt="Task Management App" class="w-full h-full object-cover object-top">
+                        <div class="project-overlay flex items-end p-6">
+                            <div class="w-full">
+                                <h3 class="text-2xl font-bold mb-2">Task Management App</h3>
+                                <div class="flex flex-wrap gap-2 mb-4">
+                                    <span class="glass px-3 py-1 rounded-full text-xs">Vue.js</span>
+                                    <span class="glass px-3 py-1 rounded-full text-xs">Express</span>
+                                    <span class="glass px-3 py-1 rounded-full text-xs">PostgreSQL</span>
+                                </div>
+                                <p class="text-sm text-slate-300 mb-4">Collaborative project management tool with
+                                    real-time updates, team chat, and advanced analytics</p>
+                                <div class="flex gap-3">
+                                    <a href="#"
+                                        class="btn-gradient px-4 py-2 !rounded-button text-sm font-semibold hover:scale-105 transition-all duration-300 whitespace-nowrap">Live
+                                        Demo</a>
+                                    <a href="#"
+                                        class="glass px-4 py-2 !rounded-button text-sm font-semibold hover:scale-105 transition-all duration-300 whitespace-nowrap">Source
+                                        Code</a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="project-card glass rounded-2xl overflow-hidden shadow-2xl">
+                    <div class="relative h-64">
+                        <img src="https://readdy.ai/api/search-image?query=beautiful%20social%20media%20dashboard%20showing%20analytics%20graphs%20user%20engagement%20metrics%20feed%20posts%20and%20notifications%20modern%20web%20application%20interface%20on%20computer%20screen%20clean%20design&width=400&height=300&seq=project-social-003&orientation=landscape"
+                            alt="Social Media Dashboard" class="w-full h-full object-cover object-top">
+                        <div class="project-overlay flex items-end p-6">
+                            <div class="w-full">
+                                <h3 class="text-2xl font-bold mb-2">Social Media Dashboard</h3>
+                                <div class="flex flex-wrap gap-2 mb-4">
+                                    <span class="glass px-3 py-1 rounded-full text-xs">React</span>
+                                    <span class="glass px-3 py-1 rounded-full text-xs">GraphQL</span>
+                                    <span class="glass px-3 py-1 rounded-full text-xs">Redis</span>
+                                </div>
+                                <p class="text-sm text-slate-300 mb-4">Comprehensive analytics platform for managing
+                                    multiple social media accounts with automated posting</p>
+                                <div class="flex gap-3">
+                                    <a href="#"
+                                        class="btn-gradient px-4 py-2 !rounded-button text-sm font-semibold hover:scale-105 transition-all duration-300 whitespace-nowrap">Live
+                                        Demo</a>
+                                    <a href="#"
+                                        class="glass px-4 py-2 !rounded-button text-sm font-semibold hover:scale-105 transition-all duration-300 whitespace-nowrap">Source
+                                        Code</a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="project-card glass rounded-2xl overflow-hidden shadow-2xl">
+                    <div class="relative h-64">
+                        <img src="https://readdy.ai/api/search-image?query=modern%20weather%20forecast%20application%20interface%20displaying%20temperature%20maps%20hourly%20predictions%20weekly%20forecast%20beautiful%20gradient%20backgrounds%20on%20mobile%20and%20desktop%20screens&width=400&height=300&seq=project-weather-004&orientation=landscape"
+                            alt="Weather Forecast App" class="w-full h-full object-cover object-top">
+                        <div class="project-overlay flex items-end p-6">
+                            <div class="w-full">
+                                <h3 class="text-2xl font-bold mb-2">Weather Forecast App</h3>
+                                <div class="flex flex-wrap gap-2 mb-4">
+                                    <span class="glass px-3 py-1 rounded-full text-xs">React Native</span>
+                                    <span class="glass px-3 py-1 rounded-full text-xs">API</span>
+                                    <span class="glass px-3 py-1 rounded-full text-xs">Maps</span>
+                                </div>
+                                <p class="text-sm text-slate-300 mb-4">Beautiful weather application with location-based
+                                    forecasts, interactive maps, and severe weather alerts</p>
+                                <div class="flex gap-3">
+                                    <a href="#"
+                                        class="btn-gradient px-4 py-2 !rounded-button text-sm font-semibold hover:scale-105 transition-all duration-300 whitespace-nowrap">Live
+                                        Demo</a>
+                                    <a href="#"
+                                        class="glass px-4 py-2 !rounded-button text-sm font-semibold hover:scale-105 transition-all duration-300 whitespace-nowrap">Source
+                                        Code</a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="project-card glass rounded-2xl overflow-hidden shadow-2xl">
+                    <div class="relative h-64">
+                        <img src="https://readdy.ai/api/search-image?query=elegant%20blog%20platform%20cms%20interface%20with%20rich%20text%20editor%20article%20preview%20grid%20clean%20typography%20modern%20content%20management%20system%20design%20on%20laptop%20screen&width=400&height=300&seq=project-blog-005&orientation=landscape"
+                            alt="Blog Platform" class="w-full h-full object-cover object-top">
+                        <div class="project-overlay flex items-end p-6">
+                            <div class="w-full">
+                                <h3 class="text-2xl font-bold mb-2">Blog Platform</h3>
+                                <div class="flex flex-wrap gap-2 mb-4">
+                                    <span class="glass px-3 py-1 rounded-full text-xs">Next.js</span>
+                                    <span class="glass px-3 py-1 rounded-full text-xs">Markdown</span>
+                                    <span class="glass px-3 py-1 rounded-full text-xs">SEO</span>
+                                </div>
+                                <p class="text-sm text-slate-300 mb-4">Modern blogging platform with markdown support,
+                                    SEO optimization, and social sharing features</p>
+                                <div class="flex gap-3">
+                                    <a href="#"
+                                        class="btn-gradient px-4 py-2 !rounded-button text-sm font-semibold hover:scale-105 transition-all duration-300 whitespace-nowrap">Live
+                                        Demo</a>
+                                    <a href="#"
+                                        class="glass px-4 py-2 !rounded-button text-sm font-semibold hover:scale-105 transition-all duration-300 whitespace-nowrap">Source
+                                        Code</a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="project-card glass rounded-2xl overflow-hidden shadow-2xl">
+                    <div class="relative h-64">
+                        <img src="https://readdy.ai/api/search-image?query=sophisticated%20fitness%20tracking%20app%20interface%20showing%20workout%20statistics%20progress%20charts%20exercise%20library%20nutrition%20plans%20modern%20health%20app%20design%20on%20smartphone&width=400&height=300&seq=project-fitness-006&orientation=landscape"
+                            alt="Fitness Tracker" class="w-full h-full object-cover object-top">
+                        <div class="project-overlay flex items-end p-6">
+                            <div class="w-full">
+                                <h3 class="text-2xl font-bold mb-2">Fitness Tracker</h3>
+                                <div class="flex flex-wrap gap-2 mb-4">
+                                    <span class="glass px-3 py-1 rounded-full text-xs">React</span>
+                                    <span class="glass px-3 py-1 rounded-full text-xs">Charts</span>
+                                    <span class="glass px-3 py-1 rounded-full text-xs">PWA</span>
+                                </div>
+                                <p class="text-sm text-slate-300 mb-4">Comprehensive fitness tracking application with
+                                    workout plans, nutrition tracking, and progress analytics</p>
+                                <div class="flex gap-3">
+                                    <a href="#"
+                                        class="btn-gradient px-4 py-2 !rounded-button text-sm font-semibold hover:scale-105 transition-all duration-300 whitespace-nowrap">Live
+                                        Demo</a>
+                                    <a href="#"
+                                        class="glass px-4 py-2 !rounded-button text-sm font-semibold hover:scale-105 transition-all duration-300 whitespace-nowrap">Source
+                                        Code</a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="experience" class="relative py-24 bg-slate-900 overflow-hidden">
+        <div class="relative z-10 max-w-5xl mx-auto px-6">
+            <div class="text-center mb-16">
+                <h2 class="text-4xl md:text-5xl font-bold mb-4">Experience</h2>
+                <div class="w-24 h-1 bg-gradient-to-r from-indigo-600 to-cyan-600 mx-auto rounded-full"></div>
+            </div>
+            <div class="relative">
+                <div class="timeline-line hidden md:block"></div>
+                <div class="space-y-12">
+                    <div class="relative flex flex-col md:flex-row items-center gap-8">
+                        <div class="md:w-1/2 md:text-right md:pr-12">
+                            <div class="glass rounded-xl p-6 hover:scale-105 transition-all duration-300 shadow-xl">
+                                <div
+                                    class="w-16 h-16 mb-4 md:ml-auto flex items-center justify-center text-3xl bg-gradient-to-br from-indigo-600 to-cyan-600 rounded-lg">
+                                    <i class="ri-building-line text-white"></i>
+                                </div>
+                                <h3 class="text-xl font-bold mb-2">Full Stack Developer</h3>
+                                <p class="text-cyan-400 mb-2">Stanvic Concepts</p>
+                                <p class="text-sm text-slate-400 mb-4">Jan 2023 - Present</p>
+                                <ul class="text-sm text-slate-300 space-y-2 text-left">
+                                    <li>• Led development of enterprise-level web applications</li>
+                                    <li>• Architected microservices infrastructure reducing server costs by 40%</li>
+                                    <li>• Mentored team of 5+ junior developers in modern web technologies</li>
+                                    <li>• Implemented CI/CD pipelines improving deployment efficiency by 60%</li>
+                                </ul>
+                            </div>
+                        </div>
+                        <div
+                            class="hidden md:flex absolute left-1/2 transform -translate-x-1/2 w-4 h-4 bg-gradient-to-br from-indigo-600 to-cyan-600 rounded-full shadow-glow">
+                        </div>
+                        <div class="md:w-1/2"></div>
+                    </div>
+
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="contact" class="relative py-24 overflow-hidden">
+        <div class="absolute inset-0 bg-gradient-to-br from-slate-900 via-indigo-900 to-slate-900"></div>
+        <div class="relative z-10 max-w-7xl mx-auto px-6">
+            <div class="text-center mb-16">
+                <h2 class="text-4xl md:text-5xl font-bold mb-4">Get In Touch</h2>
+                <div class="w-24 h-1 bg-gradient-to-r from-indigo-600 to-cyan-600 mx-auto rounded-full"></div>
+            </div>
+            <div class="grid md:grid-cols-2 gap-12">
+                <div class="space-y-6">
+                    <div class="glass rounded-xl p-6 hover:scale-105 transition-all duration-300">
+                        <div class="flex items-center gap-4">
+                            <div
+                                class="w-12 h-12 flex items-center justify-center text-2xl bg-gradient-to-br from-indigo-600 to-cyan-600 rounded-lg">
+                                <i class="ri-mail-line text-white"></i>
+                            </div>
+                            <div>
+                                <h3 class="font-semibold mb-1">Email</h3>
+                                <p class="text-slate-300">ifeanyi.victor.me.name@gmail.com</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="glass rounded-xl p-6 hover:scale-105 transition-all duration-300">
+                        <div class="flex items-center gap-4">
+                            <div
+                                class="w-12 h-12 flex items-center justify-center text-2xl bg-gradient-to-br from-indigo-600 to-cyan-600 rounded-lg">
+                                <i class="ri-map-pin-line text-white"></i>
+                            </div>
+                            <div>
+                                <h3 class="font-semibold mb-1">Location</h3>
+                                <p class="text-slate-300">Suleja, Abuja NIgeria</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="glass rounded-xl p-6 hover:scale-105 transition-all duration-300">
+                        <div class="flex items-center gap-4">
+                            <div
+                                class="w-12 h-12 flex items-center justify-center text-2xl bg-gradient-to-br from-indigo-600 to-cyan-600 rounded-lg">
+                                <i class="ri-phone-line text-white"></i>
+                            </div>
+                            <div>
+                                <h3 class="font-semibold mb-1">Phone</h3>
+                                <p class="text-slate-300">+2347041184519</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="glass rounded-xl p-6">
+                        <h3 class="font-semibold mb-4">Social Links</h3>
+                        <div class="flex gap-4">
+                            <a href="#"
+                                class="social-icon w-12 h-12 flex items-center justify-center text-2xl glass rounded-lg">
+                                <i class="ri-github-line"></i>
+                            </a>
+                            <a href="#"
+                                class="social-icon w-12 h-12 flex items-center justify-center text-2xl glass rounded-lg">
+                                <i class="ri-linkedin-line"></i>
+                            </a>
+                            <a href="#"
+                                class="social-icon w-12 h-12 flex items-center justify-center text-2xl glass rounded-lg">
+                                <i class="ri-twitter-x-line"></i>
+                            </a>
+                            <a href="#"
+                                class="social-icon w-12 h-12 flex items-center justify-center text-2xl glass rounded-lg">
+                                <i class="ri-dribbble-line"></i>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+                <div class="glass rounded-xl p-8">
+                    <h3 class="text-2xl font-bold mb-6">Send Message</h3>
+                    <form id="contactForm" class="space-y-6">
+                        <div class="relative">
+                            <input type="text" id="name"
+                                class="w-full bg-white/5 border border-white/10 rounded-lg px-4 py-3 text-white focus:border-indigo-500 transition-all duration-300"
+                                placeholder="Your Name" required>
+                        </div>
+                        <div class="relative">
+                            <input type="email" id="email"
+                                class="w-full bg-white/5 border border-white/10 rounded-lg px-4 py-3 text-white focus:border-indigo-500 transition-all duration-300"
+                                placeholder="Your Email" required>
+                        </div>
+                        <div class="relative">
+                            <input type="text" id="subject"
+                                class="w-full bg-white/5 border border-white/10 rounded-lg px-4 py-3 text-white focus:border-indigo-500 transition-all duration-300"
+                                placeholder="Subject" required>
+                        </div>
+                        <div class="relative">
+                            <textarea id="message" rows="5"
+                                class="w-full bg-white/5 border border-white/10 rounded-lg px-4 py-3 text-white focus:border-indigo-500 transition-all duration-300 resize-none"
+                                placeholder="Your Message" required></textarea>
+                        </div>
+                        <button type="submit"
+                            class="w-full btn-gradient text-white px-8 py-4 !rounded-button font-semibold hover:scale-105 transition-all duration-300 shadow-xl hover:shadow-glow whitespace-nowrap">
+                            Send Message
+                        </button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer class="bg-slate-950 py-12">
+        <div class="max-w-7xl mx-auto px-6">
+            <div class="flex flex-col items-center gap-6">
+                <div class="h-px w-full max-w-md bg-gradient-to-r from-transparent via-white/20 to-transparent"></div>
+                <p class="text-slate-400 text-sm">© 2026 Ifeanyi Victor. All rights reserved.</p>
+                <a href="#home"
+                    class="glass px-6 py-3 !rounded-button font-semibold hover:scale-105 transition-all duration-300 whitespace-nowrap">
+                    <i class="ri-arrow-up-line mr-2"></i>Back to Top
+                </a>
+            </div>
+        </div>
+    </footer>
+
+    <script src="javascript.js"></script>
+
+</body>
+
+</html>
