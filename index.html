@@ -1,0 +1,678 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Stanvic Concepts — Website consultancy specializing in custom websites, SaaS platforms, school systems, training bootcamps, and digital products.">
+  <meta name="keywords" content="website consultancy, web development Suleja, SaaS platforms Nigeria, school management systems, web training bootcamp, digital products Abuja">
+  <meta name="author" content="Stanvic Concepts">
+  <meta name="theme-color" content="#4f46e5">
+  <title>Stanvic Concepts | Websites • SaaS • School Systems • Training</title>
+
+  <!-- Open Graph / Facebook -->
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://stanvic.com.ng/">
+  <meta property="og:site_name" content="Stanvic Concepts">
+  <meta property="og:title" content="Stanvic Concepts | Websites • SaaS • School Systems • Training">
+  <meta property="og:description" content="We build high-performing websites, SaaS platforms, school management systems, and digital products tailored for business growth.">
+  <meta property="og:image" content="https://stanvic.com.ng/assets/img/og-preview.jpg">
+  <meta property="og:locale" content="en_US">
+
+  <!-- Twitter -->
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:url" content="https://stanvic.com.ng/">
+  <meta name="twitter:title" content="Stanvic Concepts | Web & SaaS Consultancy">
+  <meta name="twitter:description" content="High-performing websites, SaaS platforms, school portals, and digital training bootcamps.">
+  <meta name="twitter:image" content="https://stanvic.com.ng/assets/img/og-preview.jpg">
+
+  <!-- Favicon (SVG Brand Logo) -->
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' rx='25' fill='%234f46e5'/><text x='50%' y='68%' font-size='65' font-weight='bold' font-family='sans-serif' fill='white' text-anchor='middle'>S</text></svg>">
+
+  <!-- Prevent FOUC: apply saved / system theme before paint -->
+  <script>
+    (function () {
+      const saved = localStorage.getItem('theme');
+      const prefersDark = window.matchMedia('(prefers-color-scheme: dark)').matches;
+      const theme = saved || (prefersDark ? 'dark' : 'light');
+      document.documentElement.setAttribute('data-theme', theme);
+    })();
+  </script>
+
+  <!-- Bootstrap 5 CSS -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <!-- Bootstrap Icons -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet">
+  <!-- AOS -->
+  <link href="https://unpkg.com/aos@2.3.4/dist/aos.css" rel="stylesheet">
+  <!-- Google Fonts: Poppins -->
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+  <!-- Custom CSS -->
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body data-bs-spy="scroll" data-bs-target="#mainNav" data-bs-offset="80">
+
+  <!-- ========== NAVBAR ========== -->
+  <nav id="mainNav" class="navbar navbar-expand-lg navbar-dark fixed-top">
+    <div class="container">
+      <a class="navbar-brand fw-bold" href="#home">
+        <span class="brand-icon">S</span> Stanvic Concepts
+      </a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav"
+              aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="navbarNav">
+        <ul class="navbar-nav ms-auto align-items-lg-center gap-lg-1">
+          <li class="nav-item"><a class="nav-link" href="#home">Home</a></li>
+          <li class="nav-item"><a class="nav-link" href="#services">Services</a></li>
+          <li class="nav-item"><a class="nav-link" href="#portfolio">Portfolio</a></li>
+          <li class="nav-item"><a class="nav-link" href="#process">Process</a></li>
+          <li class="nav-item"><a class="nav-link" href="#about">About</a></li>
+          <li class="nav-item"><a class="nav-link" href="#testimonials">Testimonials</a></li>
+          <li class="nav-item"><a class="nav-link" href="#contact">Contact</a></li>
+          <li class="nav-item">
+            <button type="button" id="themeToggle" class="theme-toggle" aria-label="Toggle dark mode" title="Toggle dark mode">
+              <i class="bi bi-moon-stars-fill icon-moon"></i>
+              <i class="bi bi-sun-fill icon-sun"></i>
+            </button>
+          </li>
+          <li class="nav-item ms-lg-1">
+            <a class="btn btn-primary btn-sm px-3" href="#contact">Get a Quote</a>
+          </li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <!-- ========== HERO ========== -->
+  <section id="home" class="hero d-flex align-items-center">
+    <div class="hero-overlay"></div>
+    <div class="container position-relative">
+      <div class="row align-items-center min-vh-100 py-4">
+        <div class="col-lg-7" data-aos="fade-up" data-aos-duration="900">
+          <span class="badge rounded-pill bg-primary-subtle text-primary mb-3 px-3 py-2">
+            Website Consultancy • Suleja, Abuja
+          </span>
+          <h1 class="display-4 fw-bold text-white mb-3">
+            We build digital products that <span class="text-gradient">grow businesses</span>
+          </h1>
+          <p class="lead text-white-50 mb-4 col-lg-10">
+            Stanvic Concepts designs and develops high-performing websites, SaaS platforms, school management systems, training bootcamps, and digital products tailored for results.
+          </p>
+          <div class="d-flex flex-wrap gap-3">
+            <a href="#contact" class="btn btn-primary btn-lg px-4">
+              Start a Project <i class="bi bi-arrow-right ms-1"></i>
+            </a>
+            <a href="#portfolio" class="btn btn-outline-light btn-lg px-4">
+              View Our Work
+            </a>
+          </div>
+          <div class="hero-stats d-flex flex-wrap gap-4 mt-5">
+            <div>
+              <div class="stat-number">50+</div>
+              <div class="stat-label">Projects Delivered</div>
+            </div>
+            <div>
+              <div class="stat-number">30+</div>
+              <div class="stat-label">Happy Clients</div>
+            </div>
+            <div>
+              <div class="stat-number">5+</div>
+              <div class="stat-label">Years Experience</div>
+            </div>
+          </div>
+        </div>
+        <div class="col-lg-5 d-none d-lg-block" data-aos="fade-left" data-aos-duration="1000" data-aos-delay="200">
+          <div class="hero-visual">
+            <div class="floating-card card-1">
+              <i class="bi bi-laptop"></i>
+              <span>Websites</span>
+            </div>
+            <div class="floating-card card-2">
+              <i class="bi bi-cloud"></i>
+              <span>SaaS Platforms</span>
+            </div>
+            <div class="floating-card card-3">
+              <i class="bi bi-mortarboard"></i>
+              <span>School Systems</span>
+            </div>
+            <div class="floating-card card-4">
+              <i class="bi bi-code-slash"></i>
+              <span>Digital Products</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== SERVICES ========== -->
+  <section id="services" class="section-padding">
+    <div class="container">
+      <div class="text-center mb-5" data-aos="fade-up">
+        <span class="section-label">What We Offer</span>
+        <h2 class="section-title">Our Core Services</h2>
+        <p class="section-subtitle mx-auto">
+          End-to-end digital solutions designed to help businesses, schools, and creators thrive online.
+        </p>
+      </div>
+
+      <div class="row g-4">
+        <!-- Service 1 -->
+        <div class="col-md-6 col-lg-4" data-aos="fade-up" data-aos-delay="50">
+          <div class="service-card h-100">
+            <div class="service-icon">
+              <i class="bi bi-window-desktop"></i>
+            </div>
+            <h3 class="h5 fw-semibold">Website Design & Development</h3>
+            <p class="text-muted mb-0">
+              Custom, fast, and mobile-first websites that convert visitors into customers. From corporate sites to e-commerce stores.
+            </p>
+          </div>
+        </div>
+
+        <!-- Service 2 -->
+        <div class="col-md-6 col-lg-4" data-aos="fade-up" data-aos-delay="100">
+          <div class="service-card h-100">
+            <div class="service-icon">
+              <i class="bi bi-cloud-check"></i>
+            </div>
+            <h3 class="h5 fw-semibold">SaaS Platforms</h3>
+            <p class="text-muted mb-0">
+              Scalable software-as-a-service products with clean UX, secure backends, and subscription-ready architecture.
+            </p>
+          </div>
+        </div>
+
+        <!-- Service 3 -->
+        <div class="col-md-6 col-lg-4" data-aos="fade-up" data-aos-delay="150">
+          <div class="service-card h-100">
+            <div class="service-icon">
+              <i class="bi bi-mortarboard-fill"></i>
+            </div>
+            <h3 class="h5 fw-semibold">School Management Systems</h3>
+            <p class="text-muted mb-0">
+              Complete school portals covering student records, fees, attendance, results, parent communication, and more.
+            </p>
+          </div>
+        </div>
+
+        <!-- Service 4 -->
+        <div class="col-md-6 col-lg-4" data-aos="fade-up" data-aos-delay="200">
+          <div class="service-card h-100">
+            <div class="service-icon">
+              <i class="bi bi-people"></i>
+            </div>
+            <h3 class="h5 fw-semibold">Training Bootcamps</h3>
+            <p class="text-muted mb-0">
+              Practical, hands-on training programs in web development, digital skills, and product building for individuals and teams.
+            </p>
+          </div>
+        </div>
+
+        <!-- Service 5 -->
+        <div class="col-md-6 col-lg-4" data-aos="fade-up" data-aos-delay="250">
+          <div class="service-card h-100">
+            <div class="service-icon">
+              <i class="bi bi-box-seam"></i>
+            </div>
+            <h3 class="h5 fw-semibold">Digital Products</h3>
+            <p class="text-muted mb-0">
+              From landing pages and funnels to full digital tools and templates that generate revenue for creators and businesses.
+            </p>
+          </div>
+        </div>
+
+        <!-- Service 6 -->
+        <div class="col-md-6 col-lg-4" data-aos="fade-up" data-aos-delay="300">
+          <div class="service-card h-100">
+            <div class="service-icon">
+              <i class="bi bi-graph-up-arrow"></i>
+            </div>
+            <h3 class="h5 fw-semibold">SEO & Performance</h3>
+            <p class="text-muted mb-0">
+              Technical SEO, Core Web Vitals optimization, and performance tuning so your site ranks higher and loads faster.
+            </p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== PORTFOLIO ========== -->
+  <section id="portfolio" class="section-padding bg-light">
+    <div class="container">
+      <div class="text-center mb-5" data-aos="fade-up">
+        <span class="section-label">Our Work</span>
+        <h2 class="section-title">Recent Projects</h2>
+        <p class="section-subtitle mx-auto">
+          A selection of websites, systems, and digital products we’ve delivered for clients across Nigeria and beyond.
+        </p>
+      </div>
+
+      <div class="row g-4">
+        <!-- Project 1 -->
+        <div class="col-md-6 col-lg-4" data-aos="fade-up" data-aos-delay="50">
+          <div class="portfolio-card">
+            <div class="portfolio-img">
+              <div class="portfolio-placeholder bg-gradient-1">
+                <i class="bi bi-building"></i>
+              </div>
+              <div class="portfolio-overlay">
+                <span class="badge bg-primary">Website</span>
+              </div>
+            </div>
+            <div class="portfolio-body">
+              <h3 class="h5 mb-1">Corporate Website Redesign</h3>
+              <p class="text-muted small mb-0">Modern brand site with lead-generation focused UX and CMS integration.</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Project 2 -->
+        <div class="col-md-6 col-lg-4" data-aos="fade-up" data-aos-delay="100">
+          <div class="portfolio-card">
+            <div class="portfolio-img">
+              <div class="portfolio-placeholder bg-gradient-2">
+                <i class="bi bi-mortarboard"></i>
+              </div>
+              <div class="portfolio-overlay">
+                <span class="badge bg-success">School System</span>
+              </div>
+            </div>
+            <div class="portfolio-body">
+              <h3 class="h5 mb-1">School Management Portal</h3>
+              <p class="text-muted small mb-0">Full-featured system for student records, fees, results, and parent access.</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Project 3 -->
+        <div class="col-md-6 col-lg-4" data-aos="fade-up" data-aos-delay="150">
+          <div class="portfolio-card">
+            <div class="portfolio-img">
+              <div class="portfolio-placeholder bg-gradient-3">
+                <i class="bi bi-cloud"></i>
+              </div>
+              <div class="portfolio-overlay">
+                <span class="badge bg-info text-dark">SaaS</span>
+              </div>
+            </div>
+            <div class="portfolio-body">
+              <h3 class="h5 mb-1">SaaS Dashboard Platform</h3>
+              <p class="text-muted small mb-0">Subscription-based tool with analytics, user roles, and billing integration.</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Project 4 -->
+        <div class="col-md-6 col-lg-4" data-aos="fade-up" data-aos-delay="200">
+          <div class="portfolio-card">
+            <div class="portfolio-img">
+              <div class="portfolio-placeholder bg-gradient-4">
+                <i class="bi bi-cart3"></i>
+              </div>
+              <div class="portfolio-overlay">
+                <span class="badge bg-warning text-dark">E-commerce</span>
+              </div>
+            </div>
+            <div class="portfolio-body">
+              <h3 class="h5 mb-1">E-commerce Storefront</h3>
+              <p class="text-muted small mb-0">Fast, mobile-optimized online store with payment gateway and inventory tools.</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Project 5 -->
+        <div class="col-md-6 col-lg-4" data-aos="fade-up" data-aos-delay="250">
+          <div class="portfolio-card">
+            <div class="portfolio-img">
+              <div class="portfolio-placeholder bg-gradient-5">
+                <i class="bi bi-laptop"></i>
+              </div>
+              <div class="portfolio-overlay">
+                <span class="badge bg-secondary">Training</span>
+              </div>
+            </div>
+            <div class="portfolio-body">
+              <h3 class="h5 mb-1">Web Dev Bootcamp Platform</h3>
+              <p class="text-muted small mb-0">Learning portal with modules, progress tracking, and certificate generation.</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Project 6 -->
+        <div class="col-md-6 col-lg-4" data-aos="fade-up" data-aos-delay="300">
+          <div class="portfolio-card">
+            <div class="portfolio-img">
+              <div class="portfolio-placeholder bg-gradient-6">
+                <i class="bi bi-phone"></i>
+              </div>
+              <div class="portfolio-overlay">
+                <span class="badge bg-danger">Landing Page</span>
+              </div>
+            </div>
+            <div class="portfolio-body">
+              <h3 class="h5 mb-1">High-Converting Landing Page</h3>
+              <p class="text-muted small mb-0">Conversion-focused page for a digital product launch with A/B testing ready setup.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== PROCESS ========== -->
+  <section id="process" class="section-padding">
+    <div class="container">
+      <div class="text-center mb-5" data-aos="fade-up">
+        <span class="section-label">How We Work</span>
+        <h2 class="section-title">Our Development Process</h2>
+        <p class="section-subtitle mx-auto">
+          A clear, collaborative 4-step framework that turns your vision into a successful digital product.
+        </p>
+      </div>
+
+      <div class="row g-4 position-relative">
+        <!-- Step 1 -->
+        <div class="col-md-6 col-lg-3" data-aos="fade-up" data-aos-delay="50">
+          <div class="process-card h-100">
+            <div class="process-badge">01</div>
+            <div class="process-icon">
+              <i class="bi bi-search"></i>
+            </div>
+            <h3 class="h5 fw-semibold mb-2">1. Discovery & Strategy</h3>
+            <p class="text-muted small mb-0">
+              We analyze your business goals, target audience, and project scope to build a clear technical blueprint.
+            </p>
+          </div>
+        </div>
+
+        <!-- Step 2 -->
+        <div class="col-md-6 col-lg-3" data-aos="fade-up" data-aos-delay="100">
+          <div class="process-card h-100">
+            <div class="process-badge">02</div>
+            <div class="process-icon">
+              <i class="bi bi-palette"></i>
+            </div>
+            <h3 class="h5 fw-semibold mb-2">2. Design & Prototype</h3>
+            <p class="text-muted small mb-0">
+              We craft intuitive, mobile-first UX designs and interactive wireframes built to convert visitors into clients.
+            </p>
+          </div>
+        </div>
+
+        <!-- Step 3 -->
+        <div class="col-md-6 col-lg-3" data-aos="fade-up" data-aos-delay="150">
+          <div class="process-card h-100">
+            <div class="process-badge">03</div>
+            <div class="process-icon">
+              <i class="bi bi-code-slash"></i>
+            </div>
+            <h3 class="h5 fw-semibold mb-2">3. Build & Test</h3>
+            <p class="text-muted small mb-0">
+              We engineer clean, secure, high-speed applications using modern web standards, followed by extensive QA testing.
+            </p>
+          </div>
+        </div>
+
+        <!-- Step 4 -->
+        <div class="col-md-6 col-lg-3" data-aos="fade-up" data-aos-delay="200">
+          <div class="process-card h-100">
+            <div class="process-badge">04</div>
+            <div class="process-icon">
+              <i class="bi bi-rocket-takeoff"></i>
+            </div>
+            <h3 class="h5 fw-semibold mb-2">4. Launch & Growth</h3>
+            <p class="text-muted small mb-0">
+              We deploy your system to production, train your team, and provide continuous technical support for growth.
+            </p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== ABOUT ========== -->
+  <section id="about" class="section-padding">
+    <div class="container">
+      <div class="row align-items-center g-5">
+        <div class="col-lg-6" data-aos="fade-right">
+          <div class="about-visual">
+            <div class="about-card">
+              <i class="bi bi-lightbulb"></i>
+              <h4>Strategy First</h4>
+              <p>We start with your goals, audience, and business model before writing a single line of code.</p>
+            </div>
+            <div class="about-card">
+              <i class="bi bi-palette"></i>
+              <h4>Design That Converts</h4>
+              <p>Clean interfaces backed by proven UX patterns that guide users toward action.</p>
+            </div>
+            <div class="about-card">
+              <i class="bi bi-shield-check"></i>
+              <h4>Reliable Delivery</h4>
+              <p>Transparent process, clear timelines, and ongoing support after launch.</p>
+            </div>
+          </div>
+        </div>
+        <div class="col-lg-6" data-aos="fade-left">
+          <span class="section-label">About Us</span>
+          <h2 class="section-title">Why Stanvic Concepts?</h2>
+          <p class="mb-4">
+            Based in Suleja, Abuja, Stanvic Concepts is a website consultancy focused on building practical digital solutions that solve real problems for businesses, schools, and creators.
+          </p>
+          <p class="mb-4">
+            We combine modern design, solid engineering, and a results-driven mindset. Whether you need a simple brochure site, a complex school portal, a SaaS product, or a training program, we deliver with clarity and care.
+          </p>
+          <ul class="about-list list-unstyled mb-4">
+            <li><i class="bi bi-check-circle-fill text-primary me-2"></i> Client-focused process from discovery to launch</li>
+            <li><i class="bi bi-check-circle-fill text-primary me-2"></i> Mobile-first, performance-conscious builds</li>
+            <li><i class="bi bi-check-circle-fill text-primary me-2"></i> Clear communication and realistic timelines</li>
+            <li><i class="bi bi-check-circle-fill text-primary me-2"></i> Post-launch support and growth options</li>
+          </ul>
+          <a href="#contact" class="btn btn-primary px-4">Let’s Talk About Your Project</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== TESTIMONIALS ========== -->
+  <section id="testimonials" class="section-padding bg-light">
+    <div class="container">
+      <div class="text-center mb-5" data-aos="fade-up">
+        <span class="section-label">Client Reviews</span>
+        <h2 class="section-title">What Our Clients Say</h2>
+        <p class="section-subtitle mx-auto">
+          Feedback from school administrators, founders, and business owners who rely on our digital products.
+        </p>
+      </div>
+
+      <div class="row g-4">
+        <!-- Testimonial 1 -->
+        <div class="col-md-6 col-lg-4" data-aos="fade-up" data-aos-delay="50">
+          <div class="testimonial-card h-100">
+            <div class="rating mb-3 text-warning">
+              <i class="bi bi-star-fill"></i>
+              <i class="bi bi-star-fill"></i>
+              <i class="bi bi-star-fill"></i>
+              <i class="bi bi-star-fill"></i>
+              <i class="bi bi-star-fill"></i>
+            </div>
+            <p class="testimonial-text mb-4">
+              "Stanvic Concepts transformed our school result processing and parent portal. What used to take weeks of manual entry is now automated and error-free!"
+            </p>
+            <div class="testimonial-author d-flex align-items-center gap-3">
+              <div class="avatar-badge bg-primary text-white">EO</div>
+              <div>
+                <h4 class="h6 mb-0 fw-bold">Dr. Emmanuel Okafor</h4>
+                <span class="text-muted small">Proprietor, Heritage Academy</span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Testimonial 2 -->
+        <div class="col-md-6 col-lg-4" data-aos="fade-up" data-aos-delay="100">
+          <div class="testimonial-card h-100">
+            <div class="rating mb-3 text-warning">
+              <i class="bi bi-star-fill"></i>
+              <i class="bi bi-star-fill"></i>
+              <i class="bi bi-star-fill"></i>
+              <i class="bi bi-star-fill"></i>
+              <i class="bi bi-star-fill"></i>
+            </div>
+            <p class="testimonial-text mb-4">
+              "They delivered our SaaS platform MVP ahead of schedule with exceptional UI standards, clean code structure, and robust security."
+            </p>
+            <div class="testimonial-author d-flex align-items-center gap-3">
+              <div class="avatar-badge bg-success text-white">AB</div>
+              <div>
+                <h4 class="h6 mb-0 fw-bold">Aminu Bello</h4>
+                <span class="text-muted small">Co-Founder, CloudDesk Systems</span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Testimonial 3 -->
+        <div class="col-md-6 col-lg-4" data-aos="fade-up" data-aos-delay="150">
+          <div class="testimonial-card h-100">
+            <div class="rating mb-3 text-warning">
+              <i class="bi bi-star-fill"></i>
+              <i class="bi bi-star-fill"></i>
+              <i class="bi bi-star-fill"></i>
+              <i class="bi bi-star-fill"></i>
+              <i class="bi bi-star-fill"></i>
+            </div>
+            <p class="testimonial-text mb-4">
+              "Working with Stanvic Concepts on our corporate website redesign doubled our online quote inquiries in under two months. Fantastic support!"
+            </p>
+            <div class="testimonial-author d-flex align-items-center gap-3">
+              <div class="avatar-badge bg-info text-white">SA</div>
+              <div>
+                <h4 class="h6 mb-0 fw-bold">Sarah Adebayo</h4>
+                <span class="text-muted small">Marketing Director, Apex Digital</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== CONTACT ========== -->
+  <section id="contact" class="section-padding bg-dark text-white">
+    <div class="container">
+      <div class="row g-5">
+        <div class="col-lg-5" data-aos="fade-up">
+          <span class="section-label text-primary">Get In Touch</span>
+          <h2 class="section-title text-white">Ready to start your project?</h2>
+          <p class="text-white-50 mb-4">
+            Tell us about your idea, timeline, and goals. We’ll respond within 24 hours with next steps.
+          </p>
+
+          <div class="contact-info">
+            <div class="contact-item">
+              <div class="contact-icon"><i class="bi bi-envelope"></i></div>
+              <div>
+                <div class="contact-label">Email</div>
+                <a href="mailto:stanvicbest@gmail.com" class="contact-value">stanvicbest@gmail.com</a>
+              </div>
+            </div>
+            <div class="contact-item">
+              <div class="contact-icon"><i class="bi bi-whatsapp"></i></div>
+              <div>
+                <div class="contact-label">Phone / WhatsApp</div>
+                <a href="https://wa.me/2347041184519" class="contact-value" target="_blank" rel="noopener">+234 704 118 4519</a>
+              </div>
+            </div>
+            <div class="contact-item">
+              <div class="contact-icon"><i class="bi bi-geo-alt"></i></div>
+              <div>
+                <div class="contact-label">Location</div>
+                <span class="contact-value">Suleja, Abuja, Nigeria</span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-lg-7" data-aos="fade-up" data-aos-delay="100">
+          <form id="contactForm" class="contact-form needs-validation" novalidate>
+            <div class="row g-3">
+              <div class="col-md-6">
+                <label for="name" class="form-label">Full Name <span class="text-danger">*</span></label>
+                <input type="text" class="form-control form-control-lg" id="name" name="name" required placeholder="Your name">
+                <div class="invalid-feedback">Please enter your name.</div>
+              </div>
+              <div class="col-md-6">
+                <label for="email" class="form-label">Email <span class="text-danger">*</span></label>
+                <input type="email" class="form-control form-control-lg" id="email" name="email" required placeholder="you@example.com">
+                <div class="invalid-feedback">Please enter a valid email address.</div>
+              </div>
+              <div class="col-12">
+                <label for="subject" class="form-label">Subject</label>
+                <input type="text" class="form-control form-control-lg" id="subject" name="subject" placeholder="Project inquiry, quote request...">
+              </div>
+              <div class="col-12">
+                <label for="message" class="form-label">Message <span class="text-danger">*</span></label>
+                <textarea class="form-control form-control-lg" id="message" name="message" rows="5" required placeholder="Tell us about your project..."></textarea>
+                <div class="invalid-feedback">Please enter your message.</div>
+              </div>
+              <div class="col-12">
+                <button type="submit" class="btn btn-primary btn-lg px-5">
+                  Send Message <i class="bi bi-send ms-1"></i>
+                </button>
+              </div>
+            </div>
+            <div id="formAlert" class="alert mt-3 d-none" role="alert"></div>
+          </form>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== FOOTER ========== -->
+  <footer class="footer py-4">
+    <div class="container">
+      <div class="row align-items-center gy-3">
+        <div class="col-md-6 text-center text-md-start">
+          <a class="footer-brand" href="#home">Stanvic Concepts</a>
+          <p class="mb-0 small text-muted mt-1">Building digital products that grow businesses.</p>
+        </div>
+        <div class="col-md-6 text-center text-md-end">
+          <div class="footer-links mb-2">
+            <a href="#services">Services</a>
+            <a href="#portfolio">Portfolio</a>
+            <a href="#process">Process</a>
+            <a href="#about">About</a>
+            <a href="#testimonials">Testimonials</a>
+            <a href="#contact">Contact</a>
+          </div>
+          <p class="mb-0 small text-muted">
+            &copy; <span id="year"></span> Stanvic Concepts. All rights reserved.
+          </p>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ========== FLOATING WHATSAPP BUTTON ========== -->
+  <a href="https://wa.me/2347041184519?text=Hello%20Stanvic%20Concepts!%20I'd%20like%20to%20inquire%20about%20your%20services."
+     class="whatsapp-float"
+     target="_blank"
+     rel="noopener noreferrer"
+     aria-label="Chat on WhatsApp"
+     title="Chat with us on WhatsApp">
+    <i class="bi bi-whatsapp"></i>
+    <span class="whatsapp-tooltip">Chat with us</span>
+  </a>
+
+  <!-- Bootstrap JS -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <!-- AOS -->
+  <script src="https://unpkg.com/aos@2.3.4/dist/aos.js"></script>
+  <!-- Custom JS -->
+  <script src="script.js"></script>
+</body>
+</html>
