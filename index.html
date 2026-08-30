@@ -77,7 +77,7 @@
             </button>
           </li>
           <li class="nav-item ms-lg-1">
-            <a class="btn btn-primary btn-sm px-3" href="#contact">Get a Quote</a>
+            <button type="button" class="btn btn-primary btn-sm px-3" data-bs-toggle="modal" data-bs-target="#quoteModal">Get a Quote</button>
           </li>
         </ul>
       </div>
@@ -100,9 +100,9 @@
             Stanvic Concepts designs and develops high-performing websites, SaaS platforms, school management systems, mobile apps, CBT software, training bootcamps, and digital products tailored for results.
           </p>
           <div class="d-flex flex-wrap gap-3">
-            <a href="#contact" class="btn btn-primary btn-lg px-4">
-              Start a Project <i class="bi bi-arrow-right ms-1"></i>
-            </a>
+            <button type="button" class="btn btn-primary btn-lg px-4" data-bs-toggle="modal" data-bs-target="#quoteModal">
+              Instant Quote Calculator <i class="bi bi-calculator ms-1"></i>
+            </button>
             <a href="#portfolio" class="btn btn-outline-light btn-lg px-4">
               View Our Work
             </a>
@@ -664,6 +664,198 @@
       </div>
     </div>
   </footer>
+
+  <!-- ========== INSTANT QUOTE MODAL ========== -->
+  <div class="modal fade" id="quoteModal" tabindex="-1" aria-labelledby="quoteModalLabel" aria-hidden="true">
+    <div class="modal-dialog modal-lg modal-dialog-centered">
+      <div class="modal-content text-main border-0 shadow-lg quote-modal-content">
+        <div class="modal-header border-0 pb-0 px-4 pt-4">
+          <div>
+            <span class="badge bg-primary-subtle text-primary mb-1">Instant Calculator</span>
+            <h3 class="modal-title h4 fw-bold" id="quoteModalLabel">Get an Instant Project Quote</h3>
+          </div>
+          <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+        </div>
+        <div class="modal-body p-4">
+          <form id="quoteForm" class="needs-validation" novalidate>
+            <!-- Step Indicators -->
+            <div class="quote-steps d-flex justify-content-between mb-4 position-relative px-2">
+              <div class="step-line"></div>
+              <div class="step-item active" data-step="1">
+                <span class="step-num">1</span>
+                <span class="step-title d-none d-sm-inline">Project Type</span>
+              </div>
+              <div class="step-item" data-step="2">
+                <span class="step-num">2</span>
+                <span class="step-title d-none d-sm-inline">Features</span>
+              </div>
+              <div class="step-item" data-step="3">
+                <span class="step-num">3</span>
+                <span class="step-title d-none d-sm-inline">Details & Summary</span>
+              </div>
+            </div>
+
+            <!-- Step 1: Project Type -->
+            <div class="quote-step-content" id="step1Content">
+              <h5 class="fw-semibold mb-3">1. Select your project category</h5>
+              <div class="row g-3">
+                <div class="col-sm-6 col-md-4">
+                  <input type="radio" class="btn-check" name="projectType" id="typeWebsite" value="Website / Brand Site" data-base-min="100000" data-base-max="250000" checked>
+                  <label class="quote-option-card h-100 p-3 border rounded-3 text-center d-flex flex-column align-items-center justify-content-center cursor-pointer" for="typeWebsite">
+                    <i class="bi bi-window-desktop text-primary fs-3 mb-2"></i>
+                    <span class="fw-semibold d-block">Website / Brand</span>
+                    <span class="small text-muted">Brochure, landing page, corporate</span>
+                  </label>
+                </div>
+                <div class="col-sm-6 col-md-4">
+                  <input type="radio" class="btn-check" name="projectType" id="typeEcommerce" value="E-Commerce Store" data-base-min="200000" data-base-max="450000">
+                  <label class="quote-option-card h-100 p-3 border rounded-3 text-center d-flex flex-column align-items-center justify-content-center cursor-pointer" for="typeEcommerce">
+                    <i class="bi bi-cart3 text-primary fs-3 mb-2"></i>
+                    <span class="fw-semibold d-block">E-Commerce Store</span>
+                    <span class="small text-muted">Products, gateway, cart, admin</span>
+                  </label>
+                </div>
+                <div class="col-sm-6 col-md-4">
+                  <input type="radio" class="btn-check" name="projectType" id="typeSchool" value="School Management System" data-base-min="300000" data-base-max="700000">
+                  <label class="quote-option-card h-100 p-3 border rounded-3 text-center d-flex flex-column align-items-center justify-content-center cursor-pointer" for="typeSchool">
+                    <i class="bi bi-mortarboard text-primary fs-3 mb-2"></i>
+                    <span class="fw-semibold d-block">School System</span>
+                    <span class="small text-muted">Results, fees, students, parents</span>
+                  </label>
+                </div>
+                <div class="col-sm-6 col-md-4">
+                  <input type="radio" class="btn-check" name="projectType" id="typeHospital" value="Hospital Management System" data-base-min="450000" data-base-max="950000">
+                  <label class="quote-option-card h-100 p-3 border rounded-3 text-center d-flex flex-column align-items-center justify-content-center cursor-pointer" for="typeHospital">
+                    <i class="bi bi-hospital text-primary fs-3 mb-2"></i>
+                    <span class="fw-semibold d-block">Hospital System</span>
+                    <span class="small text-muted">Patients, doctors, pharmacy, billing</span>
+                  </label>
+                </div>
+                <div class="col-sm-6 col-md-4">
+                  <input type="radio" class="btn-check" name="projectType" id="typeCBT" value="CBT / Exam Portal" data-base-min="250000" data-base-max="550000">
+                  <label class="quote-option-card h-100 p-3 border rounded-3 text-center d-flex flex-column align-items-center justify-content-center cursor-pointer" for="typeCBT">
+                    <i class="bi bi-laptop text-primary fs-3 mb-2"></i>
+                    <span class="fw-semibold d-block">CBT / Exam Portal</span>
+                    <span class="small text-muted">Online tests, scoring, timer, reports</span>
+                  </label>
+                </div>
+                <div class="col-sm-6 col-md-4">
+                  <input type="radio" class="btn-check" name="projectType" id="typeMobileApp" value="Mobile App (Android & iOS)" data-base-min="500000" data-base-max="1200000">
+                  <label class="quote-option-card h-100 p-3 border rounded-3 text-center d-flex flex-column align-items-center justify-content-center cursor-pointer" for="typeMobileApp">
+                    <i class="bi bi-phone text-primary fs-3 mb-2"></i>
+                    <span class="fw-semibold d-block">Mobile App</span>
+                    <span class="small text-muted">Android & iOS cross-platform</span>
+                  </label>
+                </div>
+              </div>
+            </div>
+
+            <!-- Step 2: Features -->
+            <div class="quote-step-content d-none" id="step2Content">
+              <h5 class="fw-semibold mb-3">2. Select extra features & capabilities</h5>
+              <div class="row g-3">
+                <div class="col-sm-6">
+                  <div class="form-check custom-feature-check p-3 border rounded-3 h-100">
+                    <input class="form-check-input feature-item me-2" type="checkbox" id="featurePayment" value="Payment Gateway Integration" data-add-min="50000" data-add-max="100000">
+                    <label class="form-check-label w-100 cursor-pointer" for="featurePayment">
+                      <span class="fw-semibold d-block">Payment Gateway Integration</span>
+                      <span class="small text-muted">Paystack, Flutterwave, Stripe, Card/Transfer</span>
+                    </label>
+                  </div>
+                </div>
+                <div class="col-sm-6">
+                  <div class="form-check custom-feature-check p-3 border rounded-3 h-100">
+                    <input class="form-check-input feature-item me-2" type="checkbox" id="featureSMS" value="SMS & WhatsApp Alerts" data-add-min="40000" data-add-max="80000">
+                    <label class="form-check-label w-100 cursor-pointer" for="featureSMS">
+                      <span class="fw-semibold d-block">SMS & WhatsApp Alerts</span>
+                      <span class="small text-muted">Automated notifications & OTP verification</span>
+                    </label>
+                  </div>
+                </div>
+                <div class="col-sm-6">
+                  <div class="form-check custom-feature-check p-3 border rounded-3 h-100">
+                    <input class="form-check-input feature-item me-2" type="checkbox" id="featureAuth" value="Multi-role Roles & Access Control" data-add-min="60000" data-add-max="120000">
+                    <label class="form-check-label w-100 cursor-pointer" for="featureAuth">
+                      <span class="fw-semibold d-block">Multi-role Roles & Access</span>
+                      <span class="small text-muted">Admin, staff, client/student permission levels</span>
+                    </label>
+                  </div>
+                </div>
+                <div class="col-sm-6">
+                  <div class="form-check custom-feature-check p-3 border rounded-3 h-100">
+                    <input class="form-check-input feature-item me-2" type="checkbox" id="featureAnalytics" value="Advanced Analytics & PDF/Excel Exports" data-add-min="50000" data-add-max="100000">
+                    <label class="form-check-label w-100 cursor-pointer" for="featureAnalytics">
+                      <span class="fw-semibold d-block">Analytics & Reports</span>
+                      <span class="small text-muted">PDF generation, Excel exports & visual charts</span>
+                    </label>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <!-- Step 3: Contact & Summary -->
+            <div class="quote-step-content d-none" id="step3Content">
+              <h5 class="fw-semibold mb-3">3. Final details & contact info</h5>
+              <div class="quote-estimate-banner p-3 rounded-3 mb-4 text-center text-white bg-gradient">
+                <span class="small text-uppercase text-white-50 fw-semibold d-block">Estimated Investment Range</span>
+                <span id="estimatedPriceDisplay" class="fs-3 fw-bold">₦100,000 – ₦250,000</span>
+                <span class="d-block small text-white-50 mt-1">*Final quote subject to exact specifications during project discovery.</span>
+              </div>
+              <div class="row g-3">
+                <div class="col-md-6">
+                  <label for="quoteName" class="form-label">Full Name <span class="text-danger">*</span></label>
+                  <input type="text" class="form-control" id="quoteName" required placeholder="Your name">
+                  <div class="invalid-feedback">Please enter your name.</div>
+                </div>
+                <div class="col-md-6">
+                  <label for="quoteEmail" class="form-label">Email Address <span class="text-danger">*</span></label>
+                  <input type="email" class="form-control" id="quoteEmail" required placeholder="you@example.com">
+                  <div class="invalid-feedback">Please enter a valid email address.</div>
+                </div>
+                <div class="col-md-6">
+                  <label for="quotePhone" class="form-label">Phone / WhatsApp <span class="text-danger">*</span></label>
+                  <input type="tel" class="form-control" id="quotePhone" required placeholder="+234 700 000 0000">
+                  <div class="invalid-feedback">Please enter your phone or WhatsApp number.</div>
+                </div>
+                <div class="col-md-6">
+                  <label for="quoteTimeline" class="form-label">Target Timeline</label>
+                  <select class="form-select" id="quoteTimeline">
+                    <option value="Urgent (< 2 weeks)">Urgent (&lt; 2 weeks)</option>
+                    <option value="Standard (1 month)" selected>Standard (1 month)</option>
+                    <option value="Flexible (2-3 months)">Flexible (2-3 months)</option>
+                  </select>
+                </div>
+                <div class="col-12">
+                  <label for="quoteNotes" class="form-label">Additional Project Details (Optional)</label>
+                  <textarea class="form-control" id="quoteNotes" rows="2" placeholder="Briefly describe your goals or specific features needed..."></textarea>
+                </div>
+              </div>
+            </div>
+
+            <div id="quoteFormAlert" class="alert mt-3 d-none" role="alert"></div>
+
+            <!-- Footer Buttons -->
+            <div class="d-flex justify-content-between align-items-center mt-4 pt-3 border-top">
+              <button type="button" class="btn btn-outline-secondary d-none" id="prevStepBtn">
+                <i class="bi bi-arrow-left me-1"></i> Back
+              </button>
+              <div class="ms-auto d-flex gap-2">
+                <button type="button" class="btn btn-primary" id="nextStepBtn">
+                  Next Step <i class="bi bi-arrow-right ms-1"></i>
+                </button>
+                <button type="submit" class="btn btn-primary d-none" id="submitQuoteBtn">
+                  Submit Request <i class="bi bi-send ms-1"></i>
+                </button>
+                <button type="button" class="btn btn-success d-none" id="whatsappQuoteBtn">
+                  <i class="bi bi-whatsapp me-1"></i> Send via WhatsApp
+                </button>
+              </div>
+            </div>
+          </form>
+        </div>
+      </div>
+    </div>
+  </div>
 
   <!-- ========== FLOATING WHATSAPP BUTTON ========== -->
   <a href="https://wa.me/2347041184519?text=Hello%20Stanvic%20Concepts!%20I'd%20like%20to%20inquire%20about%20your%20services."

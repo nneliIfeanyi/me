@@ -122,4 +122,169 @@ document.addEventListener('DOMContentLoaded', () => {
       }, 1200);
     });
   }
+
+  // ---- Instant Quote Modal Calculator ----
+  const quoteForm = document.getElementById('quoteForm');
+  const quoteModalEl = document.getElementById('quoteModal');
+  let currentStep = 1;
+
+  if (quoteForm && quoteModalEl) {
+    const step1 = document.getElementById('step1Content');
+    const step2 = document.getElementById('step2Content');
+    const step3 = document.getElementById('step3Content');
+
+    const nextBtn = document.getElementById('nextStepBtn');
+    const prevBtn = document.getElementById('prevStepBtn');
+    const submitQuoteBtn = document.getElementById('submitQuoteBtn');
+    const whatsappQuoteBtn = document.getElementById('whatsappQuoteBtn');
+    const quoteAlert = document.getElementById('quoteFormAlert');
+
+    const stepItems = quoteForm.querySelectorAll('.step-item');
+    const priceDisplay = document.getElementById('estimatedPriceDisplay');
+
+    function calculateEstimate() {
+      const selectedType = quoteForm.querySelector('input[name="projectType"]:checked');
+      let minPrice = selectedType ? parseInt(selectedType.dataset.baseMin || 0) : 100000;
+      let maxPrice = selectedType ? parseInt(selectedType.dataset.baseMax || 0) : 250000;
+
+      const selectedFeatures = quoteForm.querySelectorAll('.feature-item:checked');
+      selectedFeatures.forEach(feature => {
+        minPrice += parseInt(feature.dataset.addMin || 0);
+        maxPrice += parseInt(feature.dataset.addMax || 0);
+      });
+
+      if (priceDisplay) {
+        priceDisplay.textContent = `₦${minPrice.toLocaleString()} – ₦${maxPrice.toLocaleString()}`;
+      }
+      return { minPrice, maxPrice };
+    }
+
+    function updateStepUI() {
+      step1.classList.add('d-none');
+      step2.classList.add('d-none');
+      step3.classList.add('d-none');
+
+      stepItems.forEach(item => {
+        const stepNum = parseInt(item.dataset.step);
+        item.classList.remove('active', 'completed');
+        if (stepNum === currentStep) {
+          item.classList.add('active');
+        } else if (stepNum < currentStep) {
+          item.classList.add('completed');
+        }
+      });
+
+      if (currentStep === 1) {
+        step1.classList.remove('d-none');
+        prevBtn.classList.add('d-none');
+        nextBtn.classList.remove('d-none');
+        submitQuoteBtn.classList.add('d-none');
+        whatsappQuoteBtn.classList.add('d-none');
+      } else if (currentStep === 2) {
+        step2.classList.remove('d-none');
+        prevBtn.classList.remove('d-none');
+        nextBtn.classList.remove('d-none');
+        submitQuoteBtn.classList.add('d-none');
+        whatsappQuoteBtn.classList.add('d-none');
+      } else if (currentStep === 3) {
+        step3.classList.remove('d-none');
+        prevBtn.classList.remove('d-none');
+        nextBtn.classList.add('d-none');
+        submitQuoteBtn.classList.remove('d-none');
+        whatsappQuoteBtn.classList.remove('d-none');
+        calculateEstimate();
+      }
+    }
+
+    quoteForm.addEventListener('change', calculateEstimate);
+
+    nextBtn.addEventListener('click', () => {
+      if (currentStep < 3) {
+        currentStep++;
+        updateStepUI();
+      }
+    });
+
+    prevBtn.addEventListener('click', () => {
+      if (currentStep > 1) {
+        currentStep--;
+        updateStepUI();
+      }
+    });
+
+    whatsappQuoteBtn.addEventListener('click', () => {
+      const name = document.getElementById('quoteName').value.trim();
+      const email = document.getElementById('quoteEmail').value.trim();
+      const phone = document.getElementById('quotePhone').value.trim();
+      const timeline = document.getElementById('quoteTimeline').value;
+      const notes = document.getElementById('quoteNotes').value.trim();
+
+      if (!name || !email || !phone) {
+        quoteForm.classList.add('was-validated');
+        return;
+      }
+
+      const selectedType = quoteForm.querySelector('input[name="projectType"]:checked')?.value || 'N/A';
+      const features = Array.from(quoteForm.querySelectorAll('.feature-item:checked')).map(f => f.value);
+      const estText = priceDisplay ? priceDisplay.textContent : '';
+
+      let message = `Hello Stanvic Concepts! I generated an Instant Project Quote on your website:\n\n`;
+      message += `📌 *Project Type*: ${selectedType}\n`;
+      message += `⚡ *Features*: ${features.length > 0 ? features.join(', ') : 'Standard Features'}\n`;
+      message += `⏱️ *Timeline*: ${timeline}\n`;
+      message += `💰 *Est. Investment*: ${estText}\n\n`;
+      message += `👤 *Client Details*:\n`;
+      message += `- Name: ${name}\n`;
+      message += `- Email: ${email}\n`;
+      message += `- Phone: ${phone}\n`;
+      if (notes) {
+        message += `- Notes: ${notes}\n`;
+      }
+
+      const waUrl = `https://wa.me/2347041184519?text=${encodeURIComponent(message)}`;
+      window.open(waUrl, '_blank');
+    });
+
+    quoteForm.addEventListener('submit', (e) => {
+      e.preventDefault();
+      e.stopPropagation();
+
+      quoteForm.classList.add('was-validated');
+
+      if (!quoteForm.checkValidity()) {
+        return;
+      }
+
+      const origText = submitQuoteBtn.innerHTML;
+      submitQuoteBtn.disabled = true;
+      submitQuoteBtn.innerHTML = 'Submitting… <span class="spinner-border spinner-border-sm ms-1"></span>';
+
+      setTimeout(() => {
+        quoteAlert.className = 'alert alert-success mt-3';
+        quoteAlert.innerHTML = '<i class="bi bi-check-circle me-2"></i>Quote request submitted! We will review your requirements and get back to you within 24 hours.';
+        quoteAlert.classList.remove('d-none');
+
+        submitQuoteBtn.disabled = false;
+        submitQuoteBtn.innerHTML = origText;
+
+        setTimeout(() => {
+          quoteAlert.classList.add('d-none');
+          const modalInstance = bootstrap.Modal.getInstance(quoteModalEl);
+          if (modalInstance) modalInstance.hide();
+          quoteForm.reset();
+          quoteForm.classList.remove('was-validated');
+          currentStep = 1;
+          updateStepUI();
+        }, 3000);
+      }, 1200);
+    });
+
+    quoteModalEl.addEventListener('hidden.bs.modal', () => {
+      currentStep = 1;
+      updateStepUI();
+      quoteForm.reset();
+      quoteForm.classList.remove('was-validated');
+      quoteAlert.classList.add('d-none');
+    });
+  }
 });
